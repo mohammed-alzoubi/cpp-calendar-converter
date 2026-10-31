@@ -1,0 +1,17 @@
+# Visual Studio user-specific files and build output
+.vs/
+x64/
+Debug/
+Release/
+
+# Local build logs
+*.log
+*.log.*
+gats-test-log-file.txt
+*.vcxproj.user
+
+# Generated executables and intermediate files
+*.exe
+*.obj
+*.pdb
+*.ilk
